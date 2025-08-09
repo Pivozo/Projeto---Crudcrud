@@ -45,7 +45,7 @@ input{
     box-shadow: 2px 1px 5px rgba(0,0,0,0.2);
 }
 
-button{
+#botaoAdd{
     padding: 10px 40px 10px 40px;
     border-radius: 5px;
     box-shadow: 5px 5px 5px rgba(0,0,0,0.2);
@@ -54,6 +54,29 @@ button{
     color: antiquewhite;
 }
 
-button:hover{
+ul {
+    margin: 20px;
+    background-color: rgb(83, 161, 163);
+    padding: 20px;
+    border-radius: 5px;
+}
+
+ul li{
+    padding: 5px;
+    background-color: rgb(83, 161, 163);
+    list-style: none;   
+}
+
+#botaoDelete{
+    padding: 5px;
+    margin-left: 20px;
     background-color: crimson;
+    font-weight: bolder;
+    color: antiquewhite;
+    border-radius: 2px;
+    border-style: none;
+}
+
+button:hover{
+    background-color: darkmagenta;
 }
